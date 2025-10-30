@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/abubakerx1da49-hyper-awesome-python-badge.png)](https://mseep.ai/app/abubakerx1da49-hyper-awesome-python)
+
 # Hyper-Awesome-Python
 Awesome++ Python is a modern, developer-first directory of the most useful, high-quality, and actively maintained tools, libraries, and resources in the Python ecosystem.
 
